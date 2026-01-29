@@ -1,3 +1,7 @@
 Welcome to the Gestor-de-citas-m-dicas wiki!
 
-Requisitos
+-Requisitos
+
+-Deliverables
+
+-Reunions
